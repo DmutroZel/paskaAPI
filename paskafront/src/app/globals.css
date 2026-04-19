@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0f0a04;
+  --color-card: #1a1106;
+  --color-card2: #211608;
+  --color-border: #3a2a10;
+  --color-gold: #e8951e;
+  --color-amber: #f0a020;
+  --color-text: #f5e8d0;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cardPulse {
+  0%, 100% { filter: brightness(0.95); }
+  50%      { filter: brightness(1.05); }
+}
+
+body {
+  @apply bg-[var(--color-bg)] text-[var(--color-text)] font-sans;
+}
+
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-hover:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 20px 40px -10px rgb(232 149 30 / 0.3);
+}

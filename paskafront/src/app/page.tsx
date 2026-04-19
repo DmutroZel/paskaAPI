@@ -9,7 +9,7 @@ export default function Home() {
       <div className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(at_center,#e8951e10_0%,transparent_70%)]" />
         <div className="text-center z-10 px-6">
-          <p className="text-amber-400 text-sm tracking-[0.35em] uppercase animate-fadeInUp">Великдень 2025</p>
+          <p className="text-amber-400 text-sm tracking-[0.35em] uppercase animate-fadeInUp">Великдень 2026</p>
           <h1 className="text-7xl md:text-8xl font-bold text-white leading-none mt-4 animate-fadeInUp" style={{ fontFamily: 'var(--font-playfair)' }}>
             Паски<br />з любов’ю
           </h1>

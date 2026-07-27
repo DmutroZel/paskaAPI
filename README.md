@@ -1,7 +1,7 @@
 # paskaAPI
 
 <p align="center">
-  <img src="https://github.com/DmytroZelenyi/paskaAPI/paskafront/blob/main/public/image.png?raw=true" alt="Project preview" width="600">
+  <img src="https://raw.githubusercontent.com/DmytroZelenyi/paskaAPI/main/paskafront/public/image.png" alt="Project preview" width="600">
 </p>
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
